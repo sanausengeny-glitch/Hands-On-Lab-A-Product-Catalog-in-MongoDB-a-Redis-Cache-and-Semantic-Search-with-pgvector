@@ -1,0 +1,9 @@
+# Cache product search result for quick reads
+SET product:SKU-1001:summary "Wireless Noise-Cancelling Headphones"
+
+# Cache product price for a short TTL
+SETEX product:SKU-1001:price 60 199.99
+
+# Read cached values
+GET product:SKU-1001:summary
+GET product:SKU-1001:price

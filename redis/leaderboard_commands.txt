@@ -1,0 +1,7 @@
+# Add products to a leaderboard based on daily views
+ZADD leaderboard:daily:views 120 SKU-1001
+ZADD leaderboard:daily:views 95 SKU-1002
+ZADD leaderboard:daily:views 88 SKU-1003
+
+# Retrieve top-performing products
+ZREVRANGE leaderboard:daily:views 0 5 WITHSCORES

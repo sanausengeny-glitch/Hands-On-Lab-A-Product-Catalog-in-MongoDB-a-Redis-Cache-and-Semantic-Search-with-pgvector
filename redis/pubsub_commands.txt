@@ -1,0 +1,5 @@
+# Publish a product update event to a channel
+PUBLISH product-updates "SKU-1001 updated"
+
+# Subscribe to the channel in a second Redis client
+SUBSCRIBE product-updates

@@ -1,0 +1,3 @@
+This lab helped me understand how different databases can be combined in one application architecture. MongoDB is a good fit for flexible product documents, while Redis supports fast cached reads and real-time features. PostgreSQL with pgvector adds the ability to perform semantic similarity search, which is especially useful for recommendation features.
+
+The most valuable part of this assignment was seeing how each database serves a different role instead of trying to use one database for everything. A polyglot architecture allows teams to choose the right tool for each requirement while keeping the overall system coherent.
